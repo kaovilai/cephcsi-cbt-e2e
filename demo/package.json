@@ -12,7 +12,7 @@
     "@slidev/theme-default": "^0.25.0"
   },
   "devDependencies": {
-    "playwright-chromium": "^1.65.2"
+    "playwright-chromium": "^1.66.0"
   },
   "overrides": {
     "dompurify": "^3.4.17"
